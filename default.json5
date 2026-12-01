@@ -166,8 +166,8 @@
       "minimumReleaseAgeBehaviour": "timestamp-optional"
     },
     {
-      "description": "Keep Dockerfile tags fixed while allowing digest updates",
-      "matchManagers": ["dockerfile"],
+      "description": "Keep docker tags fixed while allowing digest updates",
+      "matchManagers": ["dockerfile", "docker-compose"],
       "matchDatasources": ["docker"],
       "versioning": "exact",
     },
